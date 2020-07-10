@@ -93,7 +93,7 @@ kemudian lakukan percobaan registrasi email , dan cek apakah data sudah masuk ke
 
 cek apakah data sesuai dengan input yang diberikan user? ternyata database menyimpan data sesuai dengan yang di input oleh user.
 
-![image](https://user-images.githubusercontent.com/62320775/87160400-1e52c500-c2ed-11ea-92f2-b615f414b85e.png
+![image](https://user-images.githubusercontent.com/62320775/87160400-1e52c500-c2ed-11ea-92f2-b615f414b85e.png)
 
 kemudian cek, apakah fungsi informasi ketika user berhasil melakukan registrasi bisa ditampilkan di form login? ternyata berfungsi 
 
