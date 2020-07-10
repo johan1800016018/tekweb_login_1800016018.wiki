@@ -2,7 +2,7 @@ Selamat datang, kali ini kita akan membuat sistem login dengan CI (Code Igniter)
 
 1. download CodeIgniter di www.codeigniter.com kemudian extrac file nya, setelah selesai di extrac pindah ke folder htdocs dan rename sesaui project anda , disini saya mengantinya dengan nama Sistem_login.
 
-![image](https://user-images.githubusercontent.com/62320775/87152741-720ae180-c2e0-11ea-88ad-4de981841725.png
+![image](https://user-images.githubusercontent.com/62320775/87152741-720ae180-c2e0-11ea-88ad-4de981841725.png)
 
  setelah itu buat folder baru bernama tempalte di folder public dan copy bootstap yang didownload tadi difolder template.
 
@@ -42,5 +42,17 @@ setelah itu lakukan konfiguarsi di file routes.php (htdocs -> sistem_login -> ap
 ![image](https://user-images.githubusercontent.com/62320775/87155612-6f5ebb00-c2e5-11ea-8357-79352f80a8fb.png)
 
 6. buka file header.php dan arahkan url_base ke css bootstrap, seperti dibawah ini.
+
+ ![image](https://user-images.githubusercontent.com/62320775/87155863-ed22c680-c2e5-11ea-9aff-8c17c56ae91e.png)
+
+lakukan langkah serupa dengan file footer.php untuk mengarahkan url_base ke css .
+
+![image](https://user-images.githubusercontent.com/62320775/87156199-80f49280-c2e6-11ea-96be-9fbd746c20a8.png)
+
+kemudian akses localhost/sistem-login , terus pilih public maka akan muncul form seperti dibawah ini
+
+![image](https://user-images.githubusercontent.com/62320775/87156500-f5c7cc80-c2e6-11ea-9162-e669d60ae748.png)
+
+
 
 
