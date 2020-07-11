@@ -1,8 +1,8 @@
 Selamat datang, kali ini kita akan membuat sistem login dengan CI (Code Igniter). sebelum mulai membuatnya pastikan anda sudah mempunyai bootstrap, Codeigniter, dan Xampp.
 
-1. download CodeIgniter di www.codeigniter.com kemudian extrac file nya, setelah selesai di extrac pindah ke folder htdocs dan rename sesaui project anda , disini saya mengantinya dengan nama Sistem_login.
+1. download CodeIgniter di www.codeigniter.com kemudian extrac file nya, setelah selesai di extrac pindah ke folder htdocs dan rename sesaui project anda , disini saya mengantinya dengan nama login.
 
-![image](https://user-images.githubusercontent.com/62320775/87152741-720ae180-c2e0-11ea-88ad-4de981841725.png)
+![image](https://user-images.githubusercontent.com/62320775/87227406-e9b23c80-c3c4-11ea-8dee-398973e265d0.png)
 
  setelah itu buat folder baru bernama tempalte di folder public dan copy bootstap yang didownload tadi difolder template.
 
@@ -12,7 +12,7 @@ Selamat datang, kali ini kita akan membuat sistem login dengan CI (Code Igniter)
 
 ![image](https://user-images.githubusercontent.com/62320775/87153090-168d2380-c2e1-11ea-85fd-a11d0a9b3d00.png)
 
-3. kemudian buka code editor disini saya mengunakan sublime text , kemudian buka file database.php ( htdocs -> namaproject -> app -> config -> database.php) , disini akan di sesuaikan dengan database yang dibuat tadi yaitu database sistem_login.
+3. kemudian buka code editor disini saya mengunakan sublime text , kemudian buka file database.php ( htdocs -> login -> app -> config -> database.php) , disini akan di sesuaikan dengan database yang dibuat tadi yaitu database sistem_login.
 
 ![image](https://user-images.githubusercontent.com/62320775/87153689-10e40d80-c2e2-11ea-873d-1e50b1098301.png)
 
