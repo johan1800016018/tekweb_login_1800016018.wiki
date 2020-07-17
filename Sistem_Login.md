@@ -43,7 +43,7 @@ setelah itu buat file baru bernama login.php simpan di folder views.
 
 ![image](https://user-images.githubusercontent.com/62320775/87155226-c748f200-c2e4-11ea-985a-519bb7664ebf.png)
 
-setelah itu lakukan konfiguarsi di file routes.php (htdocs -> sistem_login -> app -> config -> routes.php ) sesuaikan seperti dibawah ini
+setelah itu lakukan konfiguarsi di file routes.php (htdocs -> login -> app -> config -> routes.php ) sesuaikan seperti dibawah ini
 
 ![image](https://user-images.githubusercontent.com/62320775/87155612-6f5ebb00-c2e5-11ea-8357-79352f80a8fb.png)
 
@@ -55,7 +55,7 @@ lakukan langkah serupa dengan file footer.php untuk mengarahkan url_base ke css 
 
 ![image](https://user-images.githubusercontent.com/62320775/87156199-80f49280-c2e6-11ea-96be-9fbd746c20a8.png)
 
-kemudian akses localhost/sistem-login , terus pilih public maka akan muncul form seperti dibawah ini
+kemudian akses localhost/login , terus pilih public maka akan muncul form seperti dibawah ini
 
 ![image](https://user-images.githubusercontent.com/62320775/87156500-f5c7cc80-c2e6-11ea-9162-e669d60ae748.png)
 
