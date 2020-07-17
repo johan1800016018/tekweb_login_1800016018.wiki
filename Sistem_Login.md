@@ -6,8 +6,6 @@ Selamat datang, kali ini kita akan membuat sistem login dengan CI (Code Igniter)
 
  setelah itu buat folder baru bernama tempalte di folder public dan copy bootstap yang didownload tadi difolder template.
 
-![image](https://user-images.githubusercontent.com/62320775/87153389-974c1f80-c2e1-11ea-8aae-b39a8a25abef.png)
-
 2. setelah itu aktifkan xampp , klik admin kemudian akan di arahkan ke web broswer phpmyadmin . buatlah database sistem_login kemudian buat tabel user seperti dibawah ini. buat colom firstname, lastname, email, password, datecreate, dateupdate.
 
 ![image](https://user-images.githubusercontent.com/62320775/87153090-168d2380-c2e1-11ea-85fd-a11d0a9b3d00.png)
